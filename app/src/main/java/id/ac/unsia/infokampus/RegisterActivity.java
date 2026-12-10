@@ -1,5 +1,5 @@
 // File: RegisterActivity.java — Aplikasi Info Kampus UNSIA.
-// Keterangan bahasa Indonesia untuk pembelajaran dan presentasi.
+
 package id.ac.unsia.infokampus;
 import android.app.Activity; import android.os.Bundle; import android.content.Intent; import android.widget.*;
 public class RegisterActivity extends Activity {
