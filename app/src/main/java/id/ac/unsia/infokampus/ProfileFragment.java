@@ -1,5 +1,5 @@
 // File: ProfileFragment.java — Aplikasi Info Kampus UNSIA.
-// Keterangan bahasa Indonesia untuk pembelajaran dan presentasi.
+
 package id.ac.unsia.infokampus;
 public class ProfileFragment extends BaseFragment {
  // Tampilkan username dan role dari Dashboard. Akun merupakan akun demo, bukan akun resmi kampus. Tombol informasi hak akses tambahan hanya tersedia bagi Admin.
