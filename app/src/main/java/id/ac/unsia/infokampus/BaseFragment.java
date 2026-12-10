@@ -1,5 +1,5 @@
 // File: BaseFragment.java — Aplikasi Info Kampus UNSIA.
-// Keterangan bahasa Indonesia untuk pembelajaran dan presentasi.
+
 package id.ac.unsia.infokampus;
 import android.app.*; import android.os.Bundle; import android.view.*; import android.widget.*; import android.graphics.Color; import android.graphics.Typeface; import android.content.Intent; import android.net.Uri;
 public abstract class BaseFragment extends Fragment {
