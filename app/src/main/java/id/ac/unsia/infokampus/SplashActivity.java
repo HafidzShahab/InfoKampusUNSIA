@@ -1,5 +1,5 @@
 // File: SplashActivity.java — Aplikasi Info Kampus UNSIA.
-// Keterangan bahasa Indonesia untuk pembelajaran dan presentasi.
+
 package id.ac.unsia.infokampus;
 import android.app.Activity; import android.os.*; import android.content.Intent;
 public class SplashActivity extends Activity {
