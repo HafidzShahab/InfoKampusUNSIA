@@ -1,0 +1,5 @@
+// Konfigurasi Gradle untuk membangun aplikasi Android.
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'InfoKampusUNSIA'
+include ':app'

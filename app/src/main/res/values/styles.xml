@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wadah definisi resource aplikasi. -->
+<resources>
+    <!-- Konfigurasi tema tampilan aplikasi. -->
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <!-- Nilai atribut tema. -->
+        <item name="android:fontFamily">sans</item>
+        <!-- Nilai atribut tema. -->
+        <item name="android:colorAccent">#124A80</item>
+        <!-- Nilai atribut tema. -->
+        <item name="android:statusBarColor">#103B65</item>
+        <!-- Nilai atribut tema. -->
+        <item name="android:navigationBarColor">#103B65</item>
+        <!-- Nilai atribut tema. -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Nilai atribut tema. -->
+        <item name="android:windowBackground">#F4F7FB</item>
+    </style>
+</resources>

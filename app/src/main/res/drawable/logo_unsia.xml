@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aset logo ilustrasi vektor yang dapat diskalakan. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="120dp" android:height="120dp" android:viewportWidth="120" android:viewportHeight="120">
+    
+
+    <!-- Ilustrasi ulang lambang berdasarkan referensi visual UNSIA, bukan aset resmi. -->
+    
+
+    <!-- Bentuk geometris penyusun gambar vektor. -->
+    <path android:fillColor="#FFD326" android:pathData="M10,36 Q10,29 17,25 L53,5 Q60,1 67,5 L103,25 Q110,29 110,36 L110,47 L60,19 L10,47 Z"/>
+    
+
+    <!-- Bentuk geometris penyusun gambar vektor. -->
+    <path android:fillColor="#124A80" android:pathData="M10,55 L60,27 L110,55 L110,70 L60,42 L10,70 Z M10,79 L60,51 L110,79 L103,91 L60,67 L17,91 Z M17,94 L30,87 Q60,117 90,87 L103,94 Q87,117 60,119 Q33,117 17,94 Z"/>
+    
+
+</vector>

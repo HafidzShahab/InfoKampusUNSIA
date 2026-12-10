@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Container yang menyusun komponen secara vertikal atau horizontal. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp" android:gravity="center">
+    <!-- Menampilkan aset ilustrasi logo UNSIA. -->
+    <ImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_gravity="center" android:src="@drawable/logo_unsia" android:contentDescription="Lambang UNSIA"/>
+    <!-- Menampilkan teks atau label informasi. -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INFO KAMPUS" android:textSize="28sp" android:textColor="#103B65" android:padding="8dp" android:gravity="center" android:textStyle="bold"/>
+    <!-- Menampilkan teks atau label informasi. -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Universitas Siber Asia" android:textSize="20sp" android:textColor="#103B65" android:padding="8dp" android:gravity="center"/>
+    <!-- Indikator loading pada splash screen. -->
+    <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="32dp"/>
+    <!-- Menampilkan teks atau label informasi. -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Memuat..." android:textSize="14sp" android:textColor="#103B65" android:padding="8dp" android:gravity="center"/>
+</LinearLayout>

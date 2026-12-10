@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Container yang menyusun komponen secara vertikal atau horizontal. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp">
+    <!-- Menampilkan teks atau label informasi. -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dashboard • UNSIA" android:textSize="23sp" android:textColor="#103B65" android:padding="8dp" android:textStyle="bold"/>
+    <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Keluar / Logout. -->
+    <Button android:id="@+id/logout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Keluar / Logout" android:textAllCaps="false"/>
+    <!-- Wadah tempat tiga Fragment ditampilkan bergantian. -->
+    <FrameLayout android:id="@+id/container" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <!-- Container yang menyusun komponen secara vertikal atau horizontal. -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Beranda. -->
+        <Button android:id="@+id/home" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Beranda" android:textAllCaps="false"/>
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Informasi. -->
+        <Button android:id="@+id/info" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Informasi" android:textAllCaps="false"/>
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Profil. -->
+        <Button android:id="@+id/profile" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Profil" android:textAllCaps="false"/>
+    </LinearLayout>
+</LinearLayout>

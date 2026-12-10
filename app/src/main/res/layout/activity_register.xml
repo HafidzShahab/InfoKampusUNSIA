@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Memungkinkan konten digulir pada layar kecil. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <!-- Container yang menyusun komponen secara vertikal atau horizontal. -->
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <!-- Menampilkan aset ilustrasi logo UNSIA. -->
+        <ImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_gravity="center" android:src="@drawable/logo_unsia" android:contentDescription="Lambang UNSIA"/>
+        <!-- Menampilkan teks atau label informasi. -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Universitas Siber Asia" android:textSize="23sp" android:textColor="#103B65" android:padding="8dp" android:gravity="center" android:textStyle="bold"/>
+        <!-- Menampilkan teks atau label informasi. -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INFO KAMPUS • REGISTER" android:textSize="16sp" android:textColor="#103B65" android:padding="8dp" android:gravity="center"/>
+        <!-- Menampilkan teks atau label informasi. -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Username" android:textSize="16sp" android:textColor="#103B65" android:padding="8dp"/>
+        <!-- Komponen input teks; inputType menentukan jenis masukan. ID: @+id/username. -->
+        <EditText android:id="@+id/username" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Masukkan username" android:inputType="text"/>
+        <!-- Menampilkan teks atau label informasi. -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Password" android:textSize="16sp" android:textColor="#103B65" android:padding="8dp"/>
+        <!-- Komponen input teks; inputType menentukan jenis masukan. ID: @+id/password. -->
+        <EditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Masukkan password" android:inputType="textPassword"/>
+        <!-- Menampilkan teks atau label informasi. -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Status" android:textSize="16sp" android:textColor="#103B65" android:padding="8dp"/>
+        <!-- Dropdown status yang diisi melalui Java. -->
+        <Spinner android:id="@+id/status" android:layout_width="match_parent" android:layout_height="48dp"/>
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Register. -->
+        <Button android:id="@+id/submit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Register" android:textAllCaps="false"/>
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Reset. -->
+        <Button android:id="@+id/reset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reset" android:textAllCaps="false"/>
+        <!-- Tombol yang dihubungkan dengan listener pada Java. Fungsi: Sudah punya akun? Login. -->
+        <Button android:id="@+id/switchPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sudah punya akun? Login" android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>

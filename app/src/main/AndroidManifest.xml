@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Konfigurasi utama aplikasi Android. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Identitas, tema, ikon dan daftar Activity aplikasi. -->
+    <application android:theme="@style/AppTheme" android:label="Info Kampus UNSIA" android:icon="@drawable/logo_unsia" android:allowBackup="false">
+        <!-- Deklarasi Activity; exported menentukan apakah dapat dibuka dari luar aplikasi. -->
+        <activity android:name=".DashboardActivity" android:exported="false"/>
+        <!-- Deklarasi Activity; exported menentukan apakah dapat dibuka dari luar aplikasi. -->
+        <activity android:name=".RegisterActivity" android:exported="false"/>
+        <!-- Deklarasi Activity; exported menentukan apakah dapat dibuka dari luar aplikasi. -->
+        <activity android:name=".LoginActivity" android:exported="false"/>
+        <!-- Deklarasi Activity; exported menentukan apakah dapat dibuka dari luar aplikasi. -->
+        <activity android:name=".SplashActivity" android:exported="true">
+            <!-- Menentukan SplashActivity sebagai halaman awal launcher. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
